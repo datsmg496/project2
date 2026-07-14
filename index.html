@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head> </head>
+  <body>
+    <h1><big>Đây là thắng phệ</big></h1>
+    <br />
+    <img
+      src="/image/4965da595be8d5b68cf9.jpg"
+      height="500px"
+      title="thắng phệ"
+    />
+    <table bgcolor="black">
+      <tr bgcolor="yellow">
+        <th>Stt</th>
+        <th>Họ tên</th>
+        <th>Nghề</th>
+      </tr>
+      <tr bgcolor="red">
+        <td>01</td>
+        <td>Trần Đại Thắng</td>
+        <td>Sinh viên</td>
+      </tr>
+    </table>
+    button
+    <button
+      onclick="changeText()"
+      style="border-radius: 5px; background-color: red"
+    >
+      Click me
+    </button>
+    <h1 id="h1id">Hello</h1>
+    <script>
+      changeText = () => {
+        document.getElementById("h1id").innerHTML = "goodbye";
+      };
+    </script>
+  </body>
+</html>
